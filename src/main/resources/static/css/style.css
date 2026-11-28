@@ -1,0 +1,140 @@
+
+:root {
+  --maroon: #563A78;
+  --maroon-dark: #3F285E;
+  --gold: #A78BFA;
+  --gold-soft: #EDE7FA;
+  --paper: #F3F0FA;
+  --ink: #292235;
+  --line: #DED6EB;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+h1, h2, .stat-num {
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: 0.1px;
+}
+
+.site-header {
+  background: var(--maroon);
+  color: #fff;
+  border-bottom: 4px solid var(--gold);
+}
+
+.header-sub {
+  color: #E5DDF0;
+  font-size: 0.95rem;
+}
+
+.btn-gold {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #292235;
+  font-weight: 600;
+}
+
+.btn-gold:hover, .btn-gold:focus {
+  background: #9173E5;
+  border-color: #9173E5;
+  color: #fff;
+}
+
+.btn-maroon {
+  background: var(--maroon);
+  border-color: var(--maroon);
+  color: #fff;
+}
+
+.btn-maroon:hover, .btn-maroon:focus {
+  background: var(--maroon-dark);
+  border-color: var(--maroon-dark);
+  color: #fff;
+}
+
+.btn:focus-visible, .form-control:focus, .form-select:focus {
+  box-shadow: 0 0 0 0.2rem rgba(167, 139, 250, 0.4);
+  border-color: var(--gold);
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.report-box {
+  height: 100%;
+}
+
+.stat {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--gold);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-num {
+  font-size: 1.7rem;
+  line-height: 1.1;
+  color: var(--maroon);
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: #6A6075;
+}
+
+.table thead th {
+  background: var(--gold-soft);
+  color: var(--ink);
+  border-bottom: 2px solid var(--gold);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge-status {
+  font-weight: 600;
+  padding: 0.4em 0.7em;
+  border-radius: 4px;
+}
+
+.badge-confirmed {
+  background: #DDF3E5;
+  color: #17623A;
+}
+
+.badge-pending {
+  background: #FFF0CC;
+  color: #7A5200;
+}
+
+.badge-cancelled {
+  background: #F6DADA;
+  color: #8A1C1C;
+}
+
+.empty-note {
+  color: #6A6075;
+  margin: 1rem 0 0;
+}
+
+@media (max-width: 575.98px) {
+  .site-header .btn {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
